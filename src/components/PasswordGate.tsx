@@ -45,7 +45,7 @@ export default function PasswordGate({
             onChange={(e) => setRemember(e.target.checked)}
             className="h-4 w-4 accent-[#4a92e0]"
           />
-          Запомнить на этом компьютере
+          Запомнить на этом устройстве
         </label>
         {error && <div className="mt-2 text-sm text-[#e2683c]">{error}</div>}
         <button
