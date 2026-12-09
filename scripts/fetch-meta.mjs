@@ -41,11 +41,11 @@ const LOOKBACK_DAYS = Number(process.env.LOOKBACK_DAYS || 0)
 // so 'lead' is safe and matches Ads Manager
 const PRIMARY_LEAD_TYPE = process.env.LEAD_TYPE || 'lead'
 const PLAN = {
-  budget: Number(process.env.PLAN_BUDGET || 7000),
-  leads: Number(process.env.PLAN_LEADS || 350),
+  budget: Number(process.env.PLAN_BUDGET || 10000),
+  leads: Number(process.env.PLAN_LEADS || 500),
   cpl: Number(process.env.PLAN_CPL || 20),
-  qual: Number(process.env.PLAN_QUAL || 35),
-  cpql: Number(process.env.PLAN_CPQL || 200),
+  qual: Number(process.env.PLAN_QUAL || 100),
+  cpql: Number(process.env.PLAN_CPQL || 100),
 }
 const PREVIEW_FORMAT = process.env.PREVIEW_FORMAT || 'INSTAGRAM_STORY'
 

@@ -39,11 +39,11 @@ jobs:
           MIN_DATE: '2026-06-16'
           LEAD_TYPE: lead
           PREVIEW_FORMAT: INSTAGRAM_STORY
-          PLAN_BUDGET: '7000'
-          PLAN_LEADS: '350'
+          PLAN_BUDGET: '10000'
+          PLAN_LEADS: '500'
           PLAN_CPL: '20'
-          PLAN_QUAL: '35'
-          PLAN_CPQL: '200'
+          PLAN_QUAL: '100'
+          PLAN_CPQL: '100'
         run: node scripts/fetch-meta.mjs
 
       # Reads the CRM export straight from the link-shared Google Sheet — no OAuth,
